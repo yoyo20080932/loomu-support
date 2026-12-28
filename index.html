@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Loomu Support · 使用帮助与技术支持</title>
+  <link rel="icon" type="image/png" sizes="32x32" href="./assets/favicon-32.png" />
+  <link rel="apple-touch-icon" sizes="180x180" href="./assets/apple-touch-icon.png" />
+  <style>
+    :root {
+      --brand-ink: #22201E;
+      --brand-white: #FFFFFF;
+      --brand-paper: #FAF8F5;
+      --brand-plaster: #E8E4DE;
+      --brand-graphite: #77736F;
+      --brand-accent: #C15B3E;
+      --bg-page: var(--brand-paper);
+      --bg-surface: var(--brand-white);
+      --text-primary: var(--brand-ink);
+      --text-secondary: var(--brand-graphite);
+      --border-subtle: var(--brand-plaster);
+      --action-primary: var(--brand-ink);
+      --action-primary-text: var(--brand-white);
+      --font-display: "Instrument Serif", Georgia, "Songti SC", serif;
+      --font-body: "Inter", -apple-system, BlinkMacSystemFont, "PingFang SC", sans-serif;
+      --font-mono: "IBM Plex Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+      --radius-md: 8px;
+      --radius-lg: 12px;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      background: var(--bg-page);
+      color: var(--text-primary);
+      font-family: var(--font-body);
+      line-height: 1.72;
+      -webkit-font-smoothing: antialiased;
+    }
+    .wrap {
+      max-width: 720px;
+      margin: 0 auto;
+      padding: 64px 24px 96px;
+    }
+    .eyebrow {
+      font-family: var(--font-mono);
+      font-size: 11px;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: var(--text-secondary);
+      margin-bottom: 32px;
+      display: flex;
+      justify-content: space-between;
+    }
+    .lockup {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      margin-bottom: 24px;
+    }
+    .ribbon {
+      width: 48px;
+      height: 27px;
+      display: block;
+    }
+    .wordmark {
+      font-family: var(--font-display);
+      font-size: 36px;
+      font-weight: 400;
+      letter-spacing: 0.01em;
+      margin: 0;
+      line-height: 1;
+    }
+    .hero {
+      font-family: var(--font-display);
+      font-size: 46px;
+      font-weight: 400;
+      line-height: 1.1;
+      margin: 0 0 14px;
+    }
+    .hero em { font-style: italic; }
+    .sub {
+      color: var(--text-secondary);
+      font-size: 15.5px;
+      margin: 0 0 40px;
+    }
+    .card {
+      border-top: 1px solid var(--border-subtle);
+      padding: 28px 0;
+    }
+    h2 {
+      font-family: var(--font-display);
+      font-size: 24px;
+      font-weight: 400;
+      margin: 0 0 12px;
+    }
+    p { margin: 0 0 12px; color: var(--text-primary); font-size: 15px; }
+    a { color: var(--text-primary); text-underline-offset: 4px; text-decoration-color: var(--border-subtle); }
+    a:hover { text-decoration-color: var(--brand-accent); }
+    .actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-top: 20px;
+    }
+    .btn {
+      display: inline-block;
+      padding: 10px 18px;
+      border-radius: var(--radius-md);
+      font-size: 14px;
+      font-weight: 500;
+      text-decoration: none;
+    }
+    .btn-primary {
+      background: var(--action-primary);
+      color: var(--action-primary-text);
+    }
+    .btn-secondary {
+      background: var(--bg-surface);
+      color: var(--text-primary);
+      border: 1px solid var(--border-subtle);
+    }
+    details { border-top: 1px solid var(--border-subtle); }
+    summary {
+      cursor: pointer;
+      padding: 16px 0;
+      font-size: 16px;
+      font-weight: 500;
+    }
+    summary span, .sub span { display: inline-block; }
+    details[open] { padding-bottom: 12px; }
+    a:focus-visible, summary:focus-visible { outline: 2px solid var(--brand-accent); outline-offset: 3px; }
+    a, p { overflow-wrap: anywhere; }
+    p.muted { color: var(--brand-ink); margin-bottom: 20px; }
+    @media (max-width: 440px) {
+      .wrap { padding: 28px 20px 48px; }
+      .hero { font-size: 36px; }
+      .eyebrow { margin-bottom: 22px; }
+      .actions .btn { width: 100%; text-align: center; }
+    }
+    footer {
+      border-top: 1px solid var(--border-subtle);
+      padding-top: 24px;
+      color: var(--text-secondary);
+      font-family: var(--font-mono);
+      font-size: 11.5px;
+      letter-spacing: 0.04em;
+    }
+  </style>
+</head>
+<body>
+  <main class="wrap">
+    <div class="eyebrow">
+      <span>LOOMU SUPPORT</span>
+      <span>使用帮助</span>
+    </div>
+
+    <div class="lockup">
+      <svg class="ribbon" viewBox="0 0 340 196" fill="none" aria-hidden="true">
+        <path d="M58 122 C91 110 112 54 90 49 C67 44 64 117 81 139 C105 172 126 83 151 95 C172 105 164 149 188 141 C209 135 219 101 236 108 C251 114 252 138 278 119"
+              transform="translate(34 34.044928507368724) scale(1.1774891774891776) translate(-52.5 -43.25518955202664)"
+              stroke="#22201E" stroke-width="11" stroke-linecap="round" stroke-linejoin="round" />
+      </svg>
+      <span class="wordmark">Loomu</span>
+    </div>
+
+    <h1 class="hero">Ordinary days.<br /><em>Beautifully kept.</em></h1>
+    <p class="sub">Weave ordinary days into heirloom books. <span lang="zh-Hans">寻常日子，长久珍藏。</span></p>
+
+    <section class="card">
+      <h2>Help by topic · 常见问题</h2>
+      <p>Loomu is a private, local-first family photo book app for iPad and iPhone. Arrange photos, write a story and save single pages for free. Loomu Pro unlocks print-ready PDF export for complete books.</p>
+      <p class="muted" lang="zh-Hans">Loomu 是一款注重隐私、本地优先的家庭照片成书工具。挑选照片，写下故事，免费保存单页图片。使用 Loomu Pro 可导出整本印刷级 PDF。</p>
+      <details>
+        <summary>Getting started <span lang="zh-Hans">· 开始制作</span></summary>
+        <p>Start creating without an account. Family details are optional. Choose Write today without Photos during setup or on the photo access screen to start a page. Or allow access to dated photos and tap Create a photo page on Home. Tap Done to return to the calendar, then Preview page to see the saved page in your book. Change photo access later in Profile.</p>
+        <p class="muted" lang="zh-Hans">无需登录，家庭档案可跳过。在首次设置或照片权限页点「不访问相册，先写今天」，可直接写故事。也可以授权带日期的照片，在首页点「用当天照片排版」。点「完成」回到月历，再点「预览这一页」查看保存的第一页。之后可在「我的」中管理照片权限。</p>
+        <p>If the annual shelf is empty, write a page or refresh after adding photos. With limited access, you can select more photos. If screenshots are hidden, choose Show screenshots. For photos without dates, open Albums and choose All years.</p>
+        <p class="muted" lang="zh-Hans">年度书架为空时，可以先写一页，或添加照片后刷新。仅授权部分照片时，可以再选几张。截屏被隐藏时，可点「显示截屏」。没有拍摄日期的照片，可在主题相册中选择「全部年份」手动选片。</p>
+        <p>On Home, tap Continue editing to reopen your last edited page. If a date has a down arrow, tap it to open one of up to three recent pages. Hidden days, hidden years and pages open in another window are left out.</p>
+        <p class="muted" lang="zh-Hans">在首页点「继续编辑」可回到上次编辑的页面。日期旁有下拉箭头时，点日期可从最近编辑的页面中选择，最多显示三页。隐藏的日页、隐藏的年度画册和其他窗口正在编辑的页面不会列出。</p>
+        <p>On Home, tap Make a photo book. Choose individual photos, the first 12 shown, or use the count beside a date to add more from that day. Undo batch removes just the last group. Tap a thumbnail below to move it to the cover. Review the order and tap Make book to save.</p>
+        <p class="muted" lang="zh-Hans">在首页点「选图成册」。可逐张选，也可选当前列表前 12 张，或点日期旁的数量批量添加。点「撤销批选」只撤销最近一批。点底部缩略图可把照片移到第一张作为封面。确认顺序后点「成书」保存。</p>
+      </details>
+      <details>
+        <summary>Photos and cleanup <span lang="zh-Hans">· 照片与清理</span></summary>
+        <p>In Profile → Cleanup tray, unmark photos to keep them. Only photos you select and confirm can be deleted from Photos and synced devices. Loomu protects saved references, including hidden layers and recently deleted albums.</p>
+        <p class="muted" lang="zh-Hans">在「我的 → 照片清理篓」中，取消标记会保留原图。只有勾选并确认后才会从系统相册和同步设备删除。画册中仍在使用的照片会受到保护，包括隐藏图层、待排照片和最近删除的专题册。</p>
+        <p>If another window is deleting a cover photo, wait for Photos to respond or choose a different photo. If you cancel deletion, you can save the same draft. After deletion, choose another photo or the default cover.</p>
+        <p class="muted" lang="zh-Hans">其他窗口正在清理封面照片时，请等待系统返回结果，或直接换图。取消清理后可保存原草稿。删除成功后，请改选其他照片或使用默认封面。</p>
+      </details>
+      <details>
+        <summary>Writing and dictation <span lang="zh-Hans">· 文字与口述</span></summary>
+        <p>In Write → Typography, select a text box and tap Heading, Body or Quote. Only its typeface, size and alignment change. Tap Undo to restore the previous style. Check that your text still fits.</p>
+        <p class="muted" lang="zh-Hans">在「文字 → 文字排版」中选中文本框，点「标题」「正文」或「引言」，即可调整该框的字体、字号和对齐方式。点「撤销」可还原。调整后请检查文字是否完整。</p>
+        <p>Before starting a voice note, choose Dictation → Follow app, Mandarin or English (US). Your selection stays on this device. For example, select Mandarin to dictate in Chinese while keeping the app in English. If on-device recognition is unavailable, choose another language or type.</p>
+        <p class="muted" lang="zh-Hans">开始口述前，点「口述语言」，选择「跟随应用」「普通话」或「英语（美国）」。选择保存在本机。英文界面下选 Mandarin 即可用普通话口述。若本机识别不可用，请换一种语言或打字。</p>
+        <p>If access times out, check both Speech Recognition and Microphone in Settings. Return to Loomu and start dictation again. You can cancel while waiting and keep typing.</p>
+        <p class="muted" lang="zh-Hans">授权超时后，请在系统设置中检查语音识别和麦克风两项权限，返回 Loomu 后重新点口述。等待时也可以取消并继续打字。</p>
+        <p>If a daily page may cut off your text, select the text box. Tap the suggestion to extend it down or use the suggested type size. If neither fits, resize the box or split your story. Undo reverses the adjustment.</p>
+        <p class="muted" lang="zh-Hans">日页文字可能被截断时，选中文本框，按提示向下扩展文本框或调整字号。若仍放不下，可手动放大文本框或分段。点「撤销」可恢复调整前的版面。</p>
+      </details>
+      <details>
+        <summary>Backups and moving devices <span lang="zh-Hans">· 备份与换机</span></summary>
+        <p>Moving devices? Save a .loomu backup in a private location in Files. Choose Restore from backup during setup or in Profile, review the contents and confirm replacement. Restored photos stay in Loomu. Lightweight JSON files omit photo files.</p>
+        <p class="muted" lang="zh-Hans">换机前，请将含照片的 .loomu 备份保存到「文件」中的私人位置。在新设备的引导页或「我的」中点「从备份恢复」，核对内容后确认替换。照片仅恢复至 Loomu 内。轻量 JSON 备份不含照片文件。</p>
+        <p>After restoring, open Profile → Data &amp; backup → Check photo links. Loomu checks its own copies without access to Apple Photos. Unchecked library links stay in your books. Keep the original backup if a copy is missing or unreadable.</p>
+        <p class="muted" lang="zh-Hans">恢复后，请打开「我的 → 数据与备份 → 检查照片关联」。检查 Loomu 内的副本无需授权系统相册。未检查的系统照片仍保留原关联。若有副本缺失或无法读取，请保留原始备份。</p>
+        <p>Back up before moving devices. Journal records and the packed records with artwork each have a 128 MiB limit. Photo files in .loomu are counted separately. Large books may use compression. Update Loomu on the receiving device before restoring. If a save fails, keep Loomu open, free up device storage and retry. Keep the original until you verify the restored book.</p>
+        <p class="muted" lang="zh-Hans">换机前请先备份。画册记录本身、记录与附件打包后的大小分别以 128 MiB 为限。.loomu 内的照片文件另计。大画册可能使用压缩格式，请先将新设备上的 Loomu 升级至最新版。保存失败时不要退出应用，请腾出设备空间后重试。确认恢复完整前，请保留原画册。</p>
+      </details>
+      <details>
+        <summary>Printing and PDF export <span lang="zh-Hans">· 印刷与导出</span></summary>
+        <p>Before printing, choose Output → Check text and photos. Tap a flagged date to edit the page, then check again. Photo detail is an estimate. Preview covers, calendars and other non-daily pages separately.</p>
+        <p class="muted" lang="zh-Hans">印刷前，选择「输出 → 检查文字与照片」。点选提示可回到对应日页修改，改完请重新检查。照片清晰度为估算结果。封面、月历等其他页面请另行预览。</p>
+        <p>If a photo is unavailable, open the reported page, check access or restore the original, then retry. For a restored copy, use Check photo links. Check the finished PDF before sharing.</p>
+        <p class="muted" lang="zh-Hans">若提示缺图，请按提示定位页面，检查权限或找回原图后重试。换机恢复的副本可用「检查照片关联」核对。分享前请打开新生成的 PDF 检查内容。</p>
+      </details>
+      <details>
+        <summary>Loomu Pro <span lang="zh-Hans">· 购买与恢复</span></summary>
+        <p>Open Profile → Loomu Pro → Restore purchases to recover Pro access. This does not restore books. If a purchase is awaiting approval or confirmation, check its status before trying to buy again.</p>
+        <p class="muted" lang="zh-Hans">在「我的 → Loomu Pro」中选择「恢复购买」可找回会员权益。恢复画册请使用备份文件。若购买仍待批准或确认，请先核对状态，避免重复购买。</p>
+      </details>
+    </section>
+
+    <section class="card">
+      <h2>Contact support · 联系支持</h2>
+      <p>Include your app version, device and steps to reproduce the issue. Please leave out personal photos, backups and account details.</p>
+      <p class="muted" lang="zh-Hans">请说明应用版本、设备和操作步骤。请勿发送家庭照片、备份或账号资料。</p>
+      <p><strong>Email · 联系邮箱</strong> <a href="mailto:yoyo-20080932@163.com">yoyo-20080932@163.com</a></p>
+      <div class="actions">
+        <a class="btn btn-primary" href="./privacy.html">Privacy Policy · 隐私政策</a>
+        <a class="btn btn-secondary" href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/">Terms of Use · 使用条款</a>
+      </div>
+    </section>
+
+    <footer>
+      MADE WITH LOOMU · ORDINARY DAYS. BEAUTIFULLY KEPT.
+    </footer>
+  </main>
+</body>
+</html>
